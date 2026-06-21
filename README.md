@@ -19,16 +19,20 @@
 
 ```
 value-investing-prompts/
-├── prompts/
+├── prompts/                      # 通用内核（纯文本，任何模型可用）
 │   ├── zh/value-analysis.md      # 中文完整模板
 │   └── en/value-analysis.md      # 英文完整模板
 ├── examples/                     # A股/港股/美股 填参示例
 ├── docs/
 │   └── multi-market-guide.md     # 多市场差异指南
-├── skills/value-investing/       # Claude Skill（可直接安装）
+├── platforms/                    # 各平台接入封装
+│   ├── claude/value-investing/   # Claude Skill（可直接安装）
+│   └── codex/                    # Codex 接入（占位，待补充）
 ├── LICENSE
 └── README.md
 ```
+
+> `prompts/` 是与平台无关的通用内核；`platforms/` 下按平台分别维护封装方式。
 
 ## 快速开始
 
@@ -40,13 +44,22 @@ value-investing-prompts/
 
 ### 方式二：作为 Claude Skill 安装
 
-把 `skills/value-investing/` 目录复制到你的 Claude skills 目录：
+把 Claude skill 目录复制到你的 Claude skills 目录：
 
 ```bash
-cp -r skills/value-investing ~/.claude/skills/
+cp -r platforms/claude/value-investing ~/.claude/skills/
 ```
 
-之后在对话中说"用价值投资框架分析贵州茅台"即可自动触发。
+之后在对话中说"用价值投资框架分析贵州茅台"即可自动触发。详见 [`platforms/claude/`](./platforms/claude/)。
+
+## 平台兼容性
+
+| 平台 | 接入方式 | 状态 |
+|---|---|---|
+| Claude（Code / claude.ai / Agent SDK） | 安装 [`platforms/claude/`](./platforms/claude/) 下的 Skill，自动触发 | ✅ 可用 |
+| Codex / GPT / Gemini 等 | 直接使用 [`prompts/`](./prompts/) 模板，或参考 [`platforms/codex/`](./platforms/codex/) | 🚧 Codex 封装待补充 |
+
+> Skill 的自动触发依赖 Claude 专有的 `SKILL.md` 格式，其他平台不识别。但 `prompts/` 下的模板是纯文本，任何模型都能直接使用。
 
 ## 多市场支持
 
@@ -94,10 +107,10 @@ Hand a stock to an AI and you often get hype-filled, source-less "analysis" that
 **Install as a Claude Skill:**
 
 ```bash
-cp -r skills/value-investing ~/.claude/skills/
+cp -r platforms/claude/value-investing ~/.claude/skills/
 ```
 
-Then say "analyze Apple with the value investing framework" to trigger it.
+Then say "analyze Apple with the value investing framework" to trigger it. Other platforms (Codex, GPT, Gemini) can use the plain-text templates in [`prompts/`](./prompts/) directly — see [`platforms/codex/`](./platforms/codex/).
 
 ## Disclaimer
 
