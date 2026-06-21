@@ -27,7 +27,7 @@ value-investing-prompts/
 │   └── multi-market-guide.md     # 多市场差异指南
 ├── platforms/                    # 各平台接入封装
 │   ├── claude/value-investing/   # Claude Skill（可直接安装）
-│   └── codex/                    # Codex 接入（占位，待补充）
+│   └── codex/                    # Codex 接入说明
 ├── LICENSE
 └── README.md
 ```
@@ -57,7 +57,7 @@ cp -r platforms/claude/value-investing ~/.claude/skills/
 | 平台 | 接入方式 | 状态 |
 |---|---|---|
 | Claude（Code / claude.ai / Agent SDK） | 安装 [`platforms/claude/`](./platforms/claude/) 下的 Skill，自动触发 | ✅ 可用 |
-| Codex / GPT / Gemini 等 | 直接使用 [`prompts/`](./prompts/) 模板，或参考 [`platforms/codex/`](./platforms/codex/) | 🚧 Codex 封装待补充 |
+| Codex / GPT / Gemini 等 | 直接使用 [`prompts/`](./prompts/) 模板；Codex 可参考 [`platforms/codex/`](./platforms/codex/) | 📝 接入说明已补充 |
 
 > Skill 的自动触发依赖 Claude 专有的 `SKILL.md` 格式，其他平台不识别。但 `prompts/` 下的模板是纯文本，任何模型都能直接使用。
 
@@ -78,6 +78,14 @@ cp -r platforms/claude/value-investing ~/.claude/skills/
 ## 贡献
 
 欢迎提交 Issue 和 PR：补充其他市场的差异说明、优化模板章节、翻译成更多语言。
+
+## 社区交流
+
+欢迎扫码加入「AI 工具交流」群，一起讨论 AI 投研工具与提示词工程：
+
+<img src="./docs/resource/wechat-group-qr.png" alt="AI 工具交流微信群二维码" width="240" />
+
+> 群二维码可能定期更新，若已过期请提交 Issue 提醒维护者刷新。
 
 ## 许可证
 
