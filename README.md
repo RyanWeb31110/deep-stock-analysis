@@ -1,8 +1,8 @@
-# 价值投资分析提示词 · Value Investing Prompts
+# 股票价值深度分析 · Deep Stock Analysis
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
-一套**巴菲特式价值投资**的结构化分析提示词模板，帮助你用"长期企业所有者"的视角，对一家公司做深入、严谨、可验证的投资分析。支持 **A股、港股、美股**，并附带可直接安装的 **Claude Skill**。
+一套**巴菲特式价值投资**的结构化分析提示词模板，帮助你用"长期企业所有者"的视角，对一家公司做深入、严谨、可验证的价值分析——重在看懂生意、护城河与安全边际，而非预测短期股价。支持 **A股、港股、美股**，并附带可直接安装的 **Claude Skill**。
 
 > 中文 | [English](#english)
 
@@ -18,7 +18,8 @@
 ## 目录结构
 
 ```
-value-investing-prompts/
+deep-stock-analysis/
+
 ├── prompts/                      # 通用内核（纯文本，任何模型可用）
 │   ├── zh/value-analysis.md      # 中文完整模板
 │   └── en/value-analysis.md      # 英文完整模板
@@ -95,7 +96,7 @@ cp -r platforms/claude/value-investing ~/.claude/skills/
 
 <a name="english"></a>
 
-# Value Investing Prompts (English)
+# Deep Stock Analysis (English)
 
 A structured **Buffett-style value investing** prompt template that helps you analyze a company as a long-term business owner — rigorously, verifiably, and without hype. Works for **A-share, Hong Kong, and US markets**, and ships with an installable **Claude Skill**.
 

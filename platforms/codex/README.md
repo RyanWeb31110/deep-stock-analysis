@@ -58,7 +58,7 @@ Claude 版本通过 [`../claude/value-investing/SKILL.md`](../claude/value-inves
 ```md
 # Value Investing Analysis Instructions
 
-当用户要求分析股票、公司投资价值、内在价值、护城河、安全边际、长期持有价值、估值或价值投资相关问题时，使用 value-investing-prompts 框架。
+当用户要求分析股票、公司投资价值、内在价值、护城河、安全边际、长期持有价值、估值或价值投资相关问题时，使用 deep-stock-analysis 框架。
 
 ## 工作方式
 
